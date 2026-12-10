@@ -1,0 +1,18 @@
+# Godot
+.godot/
+*.import
+export_presets.cfg
+
+# Android and Gradle
+.gradle/
+build/
+local.properties
+*.aar
+*.apk
+*.aab
+*.keystore
+
+# Editors and systems
+.idea/
+.vscode/
+.DS_Store
