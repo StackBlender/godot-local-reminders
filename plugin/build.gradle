@@ -1,0 +1,26 @@
+plugins {
+    id 'com.android.library' version '8.7.3'
+}
+
+// The Godot version this plugin is built against (compile only: the game brings Godot itself).
+def godotVersion = '4.7.2.stable'
+
+android {
+    namespace 'com.stackblender.localreminders'
+    compileSdk 35
+
+    defaultConfig {
+        minSdk 24
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    buildFeatures {
+        buildConfig false
+    }
+}
+
+dependencies {
+    compileOnly "org.godotengine:godot:$godotVersion"
+}

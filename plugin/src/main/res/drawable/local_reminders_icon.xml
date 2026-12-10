@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A plain bell for the status bar: Android shows small icons as a white silhouette. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12,3a1.5,1.5 0,0 1,1.5 1.5v0.6c2.6,0.7 4.5,3 4.5,5.9v5l2,2v1H4v-1l2,-2v-5c0,-2.9 1.9,-5.2 4.5,-5.9V4.5A1.5,1.5 0,0 1,12 3zM10,20h4a2,2 0,0 1,-4 0z" />
+</vector>

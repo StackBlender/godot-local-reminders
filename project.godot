@@ -1,0 +1,18 @@
+; The demo project: try the plugin on a phone (see README).
+
+config_version=5
+
+[application]
+
+config/name="Local Reminders Demo"
+run/main_scene="res://demo/demo.tscn"
+config/features=PackedStringArray("4.7")
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/local_reminders/plugin.cfg")
+
+[rendering]
+
+renderer/rendering_method="mobile"
+textures/vram_compression/import_etc2_astc=true
