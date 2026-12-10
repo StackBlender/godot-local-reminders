@@ -3,8 +3,8 @@
 Local reminders for Godot 4 games on Android: notifications scheduled on the device itself,
 with one permission, no network and no tracking. MIT.
 
-Made by [StackBlender](https://stackblender.com) for Tidepool, a pet game for children, where
-a grown-up can turn on a gentle daily reminder to visit the pets.
+Made by [StackBlender](https://stackblender.com) for its children's games, where a grown-up
+can turn on a gentle daily reminder.
 
 ## Why another notification plugin
 
